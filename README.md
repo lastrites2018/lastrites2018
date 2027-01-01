@@ -1,4 +1,4 @@
-<a href="https://chatgpt.com/u/jaewan" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/lastrites2018/lastrites2018/3d178103569a8f5a49060bd60ffdd2680a4376f7/assets/ai-coding-strata.svg" alt="AI coding strata"></a>
+<a href="https://chatgpt.com/u/jaewan" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/lastrites2018/lastrites2018/82f58ea574d3bebed532c3a2d9b2162120a2baba/assets/ai-coding-strata.svg" alt="AI coding strata"></a>
 
 ## 프로젝트
 
